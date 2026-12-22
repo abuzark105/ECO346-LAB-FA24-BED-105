@@ -1,0 +1,8 @@
+ECO346 Lab D3 (FA24-BED-105)
+Focus district (k=105): Jaffarabad (408)
+Weighted share: 0.000000% ; class (1-5): 1
+Unweighted share: 0.000000% ; class (1-5): 1
+Weighted Fisher-Jenks breaks (upper %): [2.746363, 8.390238, 15.844301, 25.891841, 37.683269]
+Unweighted Fisher-Jenks breaks (upper %): [3.26087, 8.510638, 17.307692, 28.823529, 42.528736]
+Districts share==0 (unweighted): 43
+Districts n<50: 7

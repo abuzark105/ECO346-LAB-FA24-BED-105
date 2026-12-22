@@ -1,0 +1,6 @@
+ECO346 Lab W1 (FA24-BED-105)
+Focus (k=105): St. Kitts and Nevis (KNA)
+Map units with 2018 value (ISO_A3_EH, Kosovo recoded): 148/177
+Map units with 2023 value (ISO_A3_EH, Kosovo recoded): 144/177
+Focus country 2018 value: 2.40950362613015
+Shared color-scale limits: 0.0 to 37.8445781946342
