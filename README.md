@@ -37,6 +37,8 @@ ECO346-LAB-FA24-BED-105/
 
 **Figure:** [`figures/w1_2018_vs_2023_equal_earth.svg`](figures/w1_2018_vs_2023_equal_earth.svg)
 
+![W1 ? 2018 vs 2023 personal remittances (% of GDP), Equal Earth, shared scale](figures/w1_2018_vs_2023_equal_earth.svg)
+
 **Numbers (for main form):**
 | Item | Value |
 |---|---:|
@@ -56,6 +58,8 @@ My prediction was partly right: the shared fixed limits (0?37.84%) made 2018 and
 **What was changed (from A4 code):** Recomputed foreign-remittance district shares **without `hhweight`** (unweighted mean of `hh_inc_remit_for > 0`; missing values left out), classified into **5 Fisher?Jenks classes**, and plotted beside the weighted A4 map. As required: Gilgit-Baltistan, Azad Jammu & Kashmir, and the five unsurveyed Balochistan districts (Panjgur, Jhal Magsi, Chagai, Zhob, Musakhel) are shown in gray and labeled **?not surveyed?**; districts with **< 50 households** are marked.
 
 **Figure:** [`figures/d3_weighted_vs_unweighted.svg`](figures/d3_weighted_vs_unweighted.svg)
+
+![D3 ? Foreign remittance receipt across Pakistan districts: weighted vs unweighted](figures/d3_weighted_vs_unweighted.svg)
 
 **Numbers (for main form):**
 | Item | Value |
